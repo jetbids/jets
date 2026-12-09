@@ -39,4 +39,4 @@ Before you begin, ensure you have the following installed on your local machine 
 1. **Clone the repository**
    ```bash
    git clone https://github.com/jetbids/jets.git
-   cd jet
+   cd jets
